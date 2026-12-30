@@ -1,0 +1,9 @@
+Feature,Importance
+CourseCategory,-0.05455000000000014
+CourseType,-0.0086666666666666
+CourseLevel,-0.06918333333333351
+CoursePrice,-0.07648333333333364
+CourseDuration,-0.020300000000000384
+PreviousEnrollments,-0.0676166666666668
+PreviousRevenue,-0.07326666666666695
+MonthNumber,0.0
